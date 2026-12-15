@@ -1,0 +1,6 @@
+reference/
+output/
+.playwright-cli/
+Optimism-2027-v2.zip
+__pycache__/
+.DS_Store
